@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import test from "node:test";
 
 import { civic1995To2000 } from "../src/data/civic-1995-2000.ts";
@@ -6,6 +7,18 @@ import {
 	catalogueSources,
 	sourceIds,
 } from "../src/data/sources.ts";
+const sourceManifest = JSON.parse(
+	readFileSync(
+		new URL("../src/data/uk-civic-source-manifest.json", import.meta.url),
+		"utf8",
+	),
+);
+const sourceFacts = JSON.parse(
+	readFileSync(
+		new URL("../src/data/uk-civic-facts.json", import.meta.url),
+		"utf8",
+	),
+);
 import { validateCatalogue } from "../src/lib/catalogue.ts";
 
 test("the 1995-2000 draft catalogue validates", () => {
@@ -37,4 +50,18 @@ test("the 2001 UK Type R PDF is recorded as a found document", () => {
 	assert.equal(source.status, "document-found");
 	assert.match(source.url, /Honda-Civic-Type-R-2001-UK\.pdf$/);
 	assert.equal(source.rightsStatus, "permission-required");
+});
+
+test("the public UK source manifest and facts stay aligned", () => {
+	assert.equal(sourceManifest.length, 35);
+	assert.equal(sourceFacts.length, 35);
+
+	const sourceIdsInManifest = new Set(
+		sourceManifest.map((source) => source.id),
+	);
+
+	for (const fact of sourceFacts) {
+		assert.ok(sourceIdsInManifest.has(fact.sourceId));
+		assert.equal(fact.extractionStatus, "archive-listing-and-pdf-metadata");
+	}
 });

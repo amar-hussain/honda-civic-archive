@@ -1,3 +1,5 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import type { CatalogueSource } from "../lib/catalogue.ts";
 
 export const sourceIds = {
@@ -26,6 +28,13 @@ export const sourceIds = {
 	typeR2001:
 		"uk-civic-type-r-2001",
 } as const;
+
+const archiveSources = JSON.parse(
+	readFileSync(
+		join(process.cwd(), "src/data/uk-civic-source-manifest.json"),
+		"utf8",
+	),
+) as CatalogueSource[];
 
 export const catalogueSources: CatalogueSource[] = [
 	{
@@ -244,4 +253,5 @@ export const catalogueSources: CatalogueSource[] = [
 			"Rights and licence remain to be assessed before publication.",
 		],
 	},
+	...archiveSources,
 ];

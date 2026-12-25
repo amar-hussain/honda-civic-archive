@@ -30,6 +30,7 @@ export interface CatalogueSource {
 	archiveId: string | null;
 	captureDate: string | null;
 	page: number | null;
+	pageCount?: number | null;
 	rightsStatus: RightsStatus;
 	notes: string[];
 }

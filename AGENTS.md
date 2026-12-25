@@ -56,6 +56,9 @@ Each published vehicle record should include:
 - verification status
 
 Keep source evidence separate from derived or generated data.
+- Keep downloaded brochure PDFs in the ignored `private-sources/` directory.
+- Publish source URLs and factual metadata, not brochure artwork, unless
+  explicit reuse permission is obtained.
 
 ## Evidence and rights rules
 
@@ -93,6 +96,9 @@ Use a status such as `unverified`, `source-found`, `verified`, or
 - Keep catalogue data in a dedicated data directory.
 - Keep source metadata in a dedicated sources directory.
 - Keep original source documents outside the public website output.
+- Run `scripts/build-source-manifest.ps1`,
+  `scripts/download-private-sources.ps1`, and
+  `scripts/extract-source-metadata.py` when refreshing source records.
 - Keep processed website images in the public asset directory.
 - Add tests for data validation and source completeness.
 - Run the smallest relevant validation command before committing.

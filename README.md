@@ -12,6 +12,11 @@ The repository contains a static Astro site for the 1995-2000 UK Civic
 timeline. The first milestone is a source-aware draft: it shows the timeline
 structure while clearly marking all unverified records and pending evidence.
 
+The project now also records 35 UK-marked Civic PDF source entries from
+Auto Catalog Archive. Private PDFs are downloaded to the ignored
+`private-sources/` directory, while public source URLs and factual metadata
+are stored in the Astro site.
+
 ## Planned stack
 
 - Astro
@@ -36,3 +41,17 @@ npm run test
 npm run check
 npm run build
 ```
+
+## Source workflow
+
+Run from the repository root:
+
+```powershell
+PowerShell -ExecutionPolicy Bypass -File .\scripts\build-source-manifest.ps1
+PowerShell -ExecutionPolicy Bypass -File .\scripts\download-private-sources.ps1
+python scripts/extract-source-metadata.py
+```
+
+The private source directory is ignored by Git. The public source manifest
+and facts are generated for the static site. Brochure artwork is not
+published from these private PDFs.

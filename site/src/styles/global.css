@@ -192,6 +192,26 @@ h1 {
 	gap: 1rem;
 }
 
+.facts-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+	gap: 1rem;
+}
+
+.facts-grid article {
+	padding: 1.25rem;
+	border: 1px solid #d7d9d2;
+	border-radius: 1rem;
+	background: #ffffff;
+}
+
+.fact-year {
+	margin: 0;
+	color: #0e5d43;
+	font-size: 2rem;
+	font-weight: 850;
+}
+
 .source-registry article {
 	padding: 1rem;
 	border: 1px solid #d7d9d2;

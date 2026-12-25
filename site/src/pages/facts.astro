@@ -1,0 +1,60 @@
+---
+import facts from "../data/uk-civic-facts.json";
+import sources from "../data/uk-civic-source-manifest.json";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const sourceMap = new Map(sources.map((source) => [source.id, source]));
+---
+
+<BaseLayout
+	title="UK Civic Source Facts"
+	description="Factual model-year and body-style records extracted from UK Civic brochure sources."
+>
+	<section class="hero">
+		<p class="eyebrow">Source-backed facts</p>
+		<h1>UK Civic source facts</h1>
+		<p>
+			These records are derived from the archive listing and private PDF
+			metadata. They are not a licence to reproduce brochure artwork.
+		</p>
+	</section>
+
+	<section aria-labelledby="facts-heading">
+		<div class="section-heading">
+			<h2 id="facts-heading">Available UK brochure facts</h2>
+			<p>{facts.length} source records</p>
+		</div>
+		<div class="facts-grid">
+			{
+				facts.map((fact) => {
+					const source = sourceMap.get(fact.sourceId);
+					return (
+						<article>
+							<p class="fact-year">{fact.modelYear}</p>
+							<h3>{fact.variant}</h3>
+							<p>
+								<strong>Body style:</strong>{" "}
+								{fact.bodyStyle}
+							</p>
+							<p>
+								<strong>Extraction:</strong>{" "}
+								{fact.extractionStatus}
+							</p>
+							<p>
+								<strong>PDF text:</strong>{" "}
+								{fact.textExtractionStatus === "found"
+									? `Found (${fact.textCharacterCount} characters)`
+									: "Not extractable"}
+							</p>
+							{source && (
+								<a href={source.url} target="_blank" rel="noreferrer">
+									Open source PDF
+								</a>
+							)}
+						</article>
+					);
+				})
+			}
+		</div>
+	</section>
+</BaseLayout>

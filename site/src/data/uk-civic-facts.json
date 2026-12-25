@@ -1,0 +1,492 @@
+[
+  {
+    "id": "uk-civic-1975-civic-1200-1500-facts",
+    "sourceId": "uk-civic-1975-civic-1200-1500",
+    "modelYear": 1975,
+    "variant": "Civic 1200 & 1500",
+    "bodyStyle": "unknown",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 11
+  },
+  {
+    "id": "uk-civic-1978-civic-facts",
+    "sourceId": "uk-civic-1978-civic",
+    "modelYear": 1978,
+    "variant": "Civic",
+    "bodyStyle": "unknown",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 13
+  },
+  {
+    "id": "uk-civic-1979-civic-facts",
+    "sourceId": "uk-civic-1979-civic",
+    "modelYear": 1979,
+    "variant": "Civic",
+    "bodyStyle": "unknown",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 19
+  },
+  {
+    "id": "uk-civic-1981-civic-facts",
+    "sourceId": "uk-civic-1981-civic",
+    "modelYear": 1981,
+    "variant": "Civic",
+    "bodyStyle": "unknown",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 7
+  },
+  {
+    "id": "uk-civic-2001-civic-type-r-facts",
+    "sourceId": "uk-civic-2001-civic-type-r",
+    "modelYear": 2001,
+    "variant": "Civic Type R",
+    "bodyStyle": "3-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 143
+  },
+  {
+    "id": "uk-civic-2003-civic-type-r-facts",
+    "sourceId": "uk-civic-2003-civic-type-r",
+    "modelYear": 2003,
+    "variant": "Civic Type R",
+    "bodyStyle": "3-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 557
+  },
+  {
+    "id": "uk-civic-2005-civic-facts",
+    "sourceId": "uk-civic-2005-civic",
+    "modelYear": 2005,
+    "variant": "Civic",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 80251
+  },
+  {
+    "id": "uk-civic-2005-civic-type-r-facts",
+    "sourceId": "uk-civic-2005-civic-type-r",
+    "modelYear": 2005,
+    "variant": "Civic Type R",
+    "bodyStyle": "3-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 25986
+  },
+  {
+    "id": "uk-civic-2006-civic-sedan-facts",
+    "sourceId": "uk-civic-2006-civic-sedan",
+    "modelYear": 2006,
+    "variant": "Civic Sedan",
+    "bodyStyle": "4-door sedan",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 17359
+  },
+  {
+    "id": "uk-civic-2007-civic-facts",
+    "sourceId": "uk-civic-2007-civic",
+    "modelYear": 2007,
+    "variant": "Civic",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 45294
+  },
+  {
+    "id": "uk-civic-2007-civic-hybrid-facts",
+    "sourceId": "uk-civic-2007-civic-hybrid",
+    "modelYear": 2007,
+    "variant": "Civic Hybrid",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 42734
+  },
+  {
+    "id": "uk-civic-2007-civic-type-r-facts",
+    "sourceId": "uk-civic-2007-civic-type-r",
+    "modelYear": 2007,
+    "variant": "Civic Type R",
+    "bodyStyle": "3-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 33627
+  },
+  {
+    "id": "uk-civic-2007-civic-type-s-facts",
+    "sourceId": "uk-civic-2007-civic-type-s",
+    "modelYear": 2007,
+    "variant": "Civic Type S",
+    "bodyStyle": "3-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 38475
+  },
+  {
+    "id": "uk-civic-2008-civic-hybrid-facts",
+    "sourceId": "uk-civic-2008-civic-hybrid",
+    "modelYear": 2008,
+    "variant": "Civic Hybrid",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 42222
+  },
+  {
+    "id": "uk-civic-2009-civic-5-door-facts",
+    "sourceId": "uk-civic-2009-civic-5-door",
+    "modelYear": 2009,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 43258
+  },
+  {
+    "id": "uk-civic-2009-civic-type-s-facts",
+    "sourceId": "uk-civic-2009-civic-type-s",
+    "modelYear": 2009,
+    "variant": "Civic Type S",
+    "bodyStyle": "3-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 34124
+  },
+  {
+    "id": "uk-civic-2012-civic-5-door-facts",
+    "sourceId": "uk-civic-2012-civic-5-door",
+    "modelYear": 2012,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 29841
+  },
+  {
+    "id": "uk-civic-2014-civic-tourer-facts",
+    "sourceId": "uk-civic-2014-civic-tourer",
+    "modelYear": 2014,
+    "variant": "Civic Tourer",
+    "bodyStyle": "estate",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 47388
+  },
+  {
+    "id": "uk-civic-2015-civic-5-door-facts",
+    "sourceId": "uk-civic-2015-civic-5-door",
+    "modelYear": 2015,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 50495
+  },
+  {
+    "id": "uk-civic-2015-civic-tourer-facts",
+    "sourceId": "uk-civic-2015-civic-tourer",
+    "modelYear": 2015,
+    "variant": "Civic Tourer",
+    "bodyStyle": "estate",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 48052
+  },
+  {
+    "id": "uk-civic-2015-civic-type-r-facts",
+    "sourceId": "uk-civic-2015-civic-type-r",
+    "modelYear": 2015,
+    "variant": "Civic Type R",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 20637
+  },
+  {
+    "id": "uk-civic-2016-civic-5-door-facts",
+    "sourceId": "uk-civic-2016-civic-5-door",
+    "modelYear": 2016,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 42152
+  },
+  {
+    "id": "uk-civic-2016-civic-tourer-facts",
+    "sourceId": "uk-civic-2016-civic-tourer",
+    "modelYear": 2016,
+    "variant": "Civic Tourer",
+    "bodyStyle": "estate",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 41962
+  },
+  {
+    "id": "uk-civic-2017-civic-5-door-facts",
+    "sourceId": "uk-civic-2017-civic-5-door",
+    "modelYear": 2017,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 39694
+  },
+  {
+    "id": "uk-civic-2017-civic-type-r-facts",
+    "sourceId": "uk-civic-2017-civic-type-r",
+    "modelYear": 2017,
+    "variant": "Civic Type R",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 1444
+  },
+  {
+    "id": "uk-civic-2018-civic-sedan-facts",
+    "sourceId": "uk-civic-2018-civic-sedan",
+    "modelYear": 2018,
+    "variant": "Civic Sedan",
+    "bodyStyle": "4-door sedan",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 32785
+  },
+  {
+    "id": "uk-civic-2019-civic-5-door-facts",
+    "sourceId": "uk-civic-2019-civic-5-door",
+    "modelYear": 2019,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 55903
+  },
+  {
+    "id": "uk-civic-2019-civic-sedan-facts",
+    "sourceId": "uk-civic-2019-civic-sedan",
+    "modelYear": 2019,
+    "variant": "Civic Sedan",
+    "bodyStyle": "4-door sedan",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 34095
+  },
+  {
+    "id": "uk-civic-2019-civic-type-r-facts",
+    "sourceId": "uk-civic-2019-civic-type-r",
+    "modelYear": 2019,
+    "variant": "Civic Type R",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 19105
+  },
+  {
+    "id": "uk-civic-2020-civic-type-r-facts",
+    "sourceId": "uk-civic-2020-civic-type-r",
+    "modelYear": 2020,
+    "variant": "Civic Type R",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 23222
+  },
+  {
+    "id": "uk-civic-2021-civic-5-door-facts",
+    "sourceId": "uk-civic-2021-civic-5-door",
+    "modelYear": 2021,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 44437
+  },
+  {
+    "id": "uk-civic-2022-civic-5-door-facts",
+    "sourceId": "uk-civic-2022-civic-5-door",
+    "modelYear": 2022,
+    "variant": "Civic 5 Door",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 41243
+  },
+  {
+    "id": "uk-civic-2025-civic-alternate-facts",
+    "sourceId": "uk-civic-2025-civic-alternate",
+    "modelYear": 2025,
+    "variant": "Civic",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 22336
+  },
+  {
+    "id": "uk-civic-2025-civic-facts",
+    "sourceId": "uk-civic-2025-civic",
+    "modelYear": 2025,
+    "variant": "Civic",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 22336
+  },
+  {
+    "id": "uk-civic-2025-civic-type-r-facts",
+    "sourceId": "uk-civic-2025-civic-type-r",
+    "modelYear": 2025,
+    "variant": "Civic Type R",
+    "bodyStyle": "5-door hatchback",
+    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Body style is derived only when explicit or reliably implied."
+    ],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 19833
+  }
+]
