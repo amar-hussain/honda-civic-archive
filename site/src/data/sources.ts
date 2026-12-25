@@ -255,3 +255,7 @@ export const catalogueSources: CatalogueSource[] = [
 	},
 	...archiveSources,
 ];
+
+export function getSourceById(id: string): CatalogueSource | undefined {
+	return catalogueSources.find((source) => source.id === id);
+}

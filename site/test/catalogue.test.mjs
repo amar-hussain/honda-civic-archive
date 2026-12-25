@@ -7,6 +7,10 @@ import {
 	catalogueSources,
 	sourceIds,
 } from "../src/data/sources.ts";
+import {
+	validateVerifiedFacts,
+	verifiedFacts,
+} from "../src/data/verified-facts.ts";
 const sourceManifest = JSON.parse(
 	readFileSync(
 		new URL("../src/data/uk-civic-source-manifest.json", import.meta.url),
@@ -69,4 +73,12 @@ test("the public UK source manifest and facts stay aligned", () => {
 			].includes(fact.extractionStatus),
 		);
 	}
+});
+
+test("verified 2005 facts have sources and page evidence", () => {
+	assert.deepEqual(
+		validateVerifiedFacts(verifiedFacts, catalogueSources),
+		[],
+	);
+	assert.equal(verifiedFacts.length, 3);
 });
