@@ -187,6 +187,45 @@ h1 {
 	line-height: 1.7;
 }
 
+.source-registry {
+	display: grid;
+	gap: 1rem;
+}
+
+.source-registry article {
+	padding: 1rem;
+	border: 1px solid #d7d9d2;
+	border-radius: 0.75rem;
+}
+
+.source-registry h3 {
+	margin: 0 0 0.5rem;
+}
+
+.source-registry p {
+	display: flex;
+	gap: 0.5rem;
+	margin: 0;
+}
+
+.source-kind,
+.source-status {
+	padding: 0.25rem 0.5rem;
+	border-radius: 999px;
+	font-size: 0.75rem;
+	font-weight: 750;
+}
+
+.source-kind {
+	color: #21506d;
+	background: #dbeef8;
+}
+
+.source-status {
+	color: #724400;
+	background: #fff0c5;
+}
+
 .search-date {
 	margin-bottom: 0;
 	color: #59645f;

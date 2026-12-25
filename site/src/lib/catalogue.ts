@@ -11,6 +11,10 @@ export type RightsStatus =
 	| "permission-required"
 	| "not-assessed";
 
+export type SourceKind = "brochure" | "price-list" | "press-pack";
+
+export type SourceStatus = "listing-lead" | "document-found" | "verified";
+
 export type ImageStatus =
 	| "missing"
 	| "source-found"
@@ -18,12 +22,16 @@ export type ImageStatus =
 	| "reconstructed";
 
 export interface CatalogueSource {
+	id: string;
+	kind: SourceKind;
+	status: SourceStatus;
 	document: string;
 	url: string | null;
 	archiveId: string | null;
 	captureDate: string | null;
 	page: number | null;
 	rightsStatus: RightsStatus;
+	notes: string[];
 }
 
 export interface CatalogueRecord {
@@ -37,7 +45,7 @@ export interface CatalogueRecord {
 	trimCandidates: string[];
 	engines: string[];
 	gearboxes: string[];
-	source: CatalogueSource;
+	sourceIds: string[];
 	verificationStatus: VerificationStatus;
 	imageStatus: ImageStatus;
 	notes: string[];
@@ -48,9 +56,13 @@ export interface ValidationIssue {
 	message: string;
 }
 
-export function validateCatalogue(records: CatalogueRecord[]): ValidationIssue[] {
+export function validateCatalogue(
+	records: CatalogueRecord[],
+	sources: CatalogueSource[] = [],
+): ValidationIssue[] {
 	const issues: ValidationIssue[] = [];
 	const ids = new Set<string>();
+	const sourceIds = new Set(sources.map((source) => source.id));
 
 	for (const record of records) {
 		if (ids.has(record.id)) {
@@ -75,25 +87,52 @@ export function validateCatalogue(records: CatalogueRecord[]): ValidationIssue[]
 			});
 		}
 
-		if (
-			record.verificationStatus === "verified" &&
-			record.source.url === null &&
-			record.source.archiveId === null
-		) {
-			issues.push({
-				recordId: record.id,
-				message: "Verified records require a source URL or archive id",
-			});
+		for (const sourceId of record.sourceIds) {
+			if (!sourceIds.has(sourceId)) {
+				issues.push({
+					recordId: record.id,
+					message: `Unknown source id: ${sourceId}`,
+				});
+			}
 		}
 
 		if (
-			record.verificationStatus === "verified" &&
-			record.source.rightsStatus === "not-assessed"
+			(record.verificationStatus === "source-found" ||
+				record.verificationStatus === "verified") &&
+			record.sourceIds.length === 0
 		) {
 			issues.push({
 				recordId: record.id,
-				message: "Verified records require an assessed rights status",
+				message: "Source-backed records require a source id",
 			});
+		}
+
+		if (record.verificationStatus === "verified") {
+			const recordSources = sources.filter((source) =>
+				record.sourceIds.includes(source.id),
+			);
+
+			if (
+				recordSources.every(
+					(source) => source.url === null && source.archiveId === null,
+				)
+			) {
+				issues.push({
+					recordId: record.id,
+					message: "Verified records require a source URL or archive id",
+				});
+			}
+
+			if (
+				recordSources.every(
+					(source) => source.rightsStatus === "not-assessed",
+				)
+			) {
+				issues.push({
+					recordId: record.id,
+					message: "Verified records require an assessed rights status",
+				});
+			}
 		}
 
 		if (
@@ -105,9 +144,19 @@ export function validateCatalogue(records: CatalogueRecord[]): ValidationIssue[]
 				message: "Reconstructed images require a verified record",
 			});
 		}
+
 	}
 
 	return issues;
+}
+
+export function formatSourceStatus(status: SourceStatus): string {
+	const labels: Record<SourceStatus, string> = {
+		"listing-lead": "Listing lead",
+		"document-found": "Document found",
+		verified: "Verified",
+	};
+	return labels[status];
 }
 
 export function formatVerificationStatus(status: VerificationStatus): string {

@@ -58,7 +58,10 @@ const facelift = civic1995To2000.filter(
 									: "Evidence pending"}
 							</p>
 							<p>
-								<strong>Source:</strong> {record.source.document}
+								<strong>Source leads:</strong>{" "}
+								{record.sourceIds.length
+									? `${record.sourceIds.length} recorded`
+									: "Evidence pending"}
 							</p>
 						</div>
 					</article>
