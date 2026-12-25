@@ -70,9 +70,16 @@ test("the public UK source manifest and facts stay aligned", () => {
 			[
 				"archive-listing-and-pdf-text",
 				"archive-listing-only",
+				"market-mismatch",
 			].includes(fact.extractionStatus),
 		);
 	}
+
+	const irelandSource = sourceManifest.find(
+		(source) => source.id === "uk-civic-2006-civic-sedan",
+	);
+	assert.equal(irelandSource.market, "IE");
+	assert.equal(irelandSource.status, "market-mismatch");
 });
 
 test("verified 2005 facts have sources and page evidence", () => {

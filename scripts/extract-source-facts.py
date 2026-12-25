@@ -158,12 +158,24 @@ def main() -> None:
         trims = add_variant_trim_candidate(source["variant"], trims)
         gearboxes = extract_gearboxes(text) if usable_text else []
 
+        market = source.get("market", "unknown")
+        extraction_status = (
+            "market-mismatch"
+            if market != "UK"
+            else (
+                "archive-listing-and-pdf-text"
+                if usable_text
+                else "archive-listing-only"
+            )
+        )
+
         facts.append(
             {
                 "id": f"{source['id']}-facts",
                 "sourceId": source["id"],
                 "modelYear": source["modelYear"],
                 "variant": source["variant"],
+                "market": market,
                 "bodyStyles": body_styles,
                 "bodyStyle": body_styles[0] if len(body_styles) == 1 else "unknown",
                 "trimCandidates": trims,
@@ -171,11 +183,7 @@ def main() -> None:
                 "gearboxes": gearboxes,
                 "textExtractionStatus": "found" if usable_text else "none",
                 "textCharacterCount": len(text),
-                "extractionStatus": (
-                    "archive-listing-and-pdf-text"
-                    if usable_text
-                    else "archive-listing-only"
-                ),
+                "extractionStatus": extraction_status,
                 "notes": [
                     "Variant and model year extracted from the archive listing.",
                     "Text facts are extracted from the private PDF only.",

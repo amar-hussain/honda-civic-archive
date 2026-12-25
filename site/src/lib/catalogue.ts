@@ -13,7 +13,13 @@ export type RightsStatus =
 
 export type SourceKind = "brochure" | "price-list" | "press-pack";
 
-export type SourceStatus = "listing-lead" | "document-found" | "verified";
+export type SourceStatus =
+	| "listing-lead"
+	| "document-found"
+	| "market-mismatch"
+	| "verified";
+
+export type SourceMarket = "UK" | "IE" | "unknown";
 
 export type ImageStatus =
 	| "missing"
@@ -25,6 +31,7 @@ export interface CatalogueSource {
 	id: string;
 	kind: SourceKind;
 	status: SourceStatus;
+	market: SourceMarket;
 	document: string;
 	url: string | null;
 	archiveId: string | null;
@@ -155,6 +162,7 @@ export function formatSourceStatus(status: SourceStatus): string {
 	const labels: Record<SourceStatus, string> = {
 		"listing-lead": "Listing lead",
 		"document-found": "Document found",
+		"market-mismatch": "Market mismatch",
 		verified: "Verified",
 	};
 	return labels[status];

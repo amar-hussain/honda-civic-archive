@@ -236,6 +236,15 @@ h1 {
 	font-weight: 750;
 }
 
+.source-market {
+	padding: 0.25rem 0.5rem;
+	border-radius: 999px;
+	color: #4a4540;
+	background: #ece8e2;
+	font-size: 0.75rem;
+	font-weight: 750;
+}
+
 .source-kind {
 	color: #21506d;
 	background: #dbeef8;

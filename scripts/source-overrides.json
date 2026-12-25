@@ -1,0 +1,12 @@
+{
+  "uk-civic-2006-civic-sedan": {
+    "market": "IE",
+    "status": "market-mismatch",
+    "notes": [
+      "Archive listing labels this brochure as UK.",
+      "PDF footer says it applies to the Republic of Ireland.",
+      "PDF footer names Universal Honda Limited in Dublin.",
+      "Do not use this source for UK-market claims."
+    ]
+  }
+}

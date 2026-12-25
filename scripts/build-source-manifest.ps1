@@ -3,11 +3,13 @@ $ErrorActionPreference = "Stop"
 $siteDataDirectory = Join-Path $PSScriptRoot "..\site\src\data"
 $privateDirectory = Join-Path $PSScriptRoot "..\private-sources"
 $archiveUrl = "https://autocatalogarchive.com/lancia/"
+$overridesPath = Join-Path $PSScriptRoot "source-overrides.json"
 
 New-Item -ItemType Directory -Force -Path $siteDataDirectory | Out-Null
 New-Item -ItemType Directory -Force -Path $privateDirectory | Out-Null
 
 $html = (Invoke-WebRequest -Uri $archiveUrl -UseBasicParsing).Content
+$overrides = Get-Content -Raw $overridesPath | ConvertFrom-Json
 $pattern =
 	'(?s)onclick="location\.href=''([^'']+)'';".*?<p>(.*?)</p>'
 
@@ -36,11 +38,26 @@ $sourceRecords = foreach ($match in $matches) {
 		$id = "$id-alternate"
 	}
 	$seenIds[$id] = $true
+	$override = $overrides.$id
+	$market = "UK"
+	$status = "document-found"
+	$sourceNotes = @(
+		"Direct UK brochure PDF found on Auto Catalog Archive."
+		"Source metadata extracted from the archive listing."
+		"Rights and licence remain to be assessed before publication."
+	)
+
+	if ($override) {
+		$market = $override.market
+		$status = $override.status
+		$sourceNotes = @($override.notes)
+	}
 
 	[PSCustomObject]@{
 		id = $id
 		kind = "brochure"
-		status = "document-found"
+		status = $status
+		market = $market
 		document = $label
 		url = $url
 		archiveId = $null
@@ -48,11 +65,7 @@ $sourceRecords = foreach ($match in $matches) {
 		page = $null
 		pageCount = $null
 		rightsStatus = "permission-required"
-		notes = @(
-			"Direct UK brochure PDF found on Auto Catalog Archive."
-			"Source metadata extracted from the archive listing."
-			"Rights and licence remain to be assessed before publication."
-		)
+		notes = $sourceNotes
 		modelYear = $year
 		variant = $variant
 	}
@@ -70,6 +83,7 @@ $publicManifest = $sourceRecords | ForEach-Object {
 		id = $_.id
 		kind = $_.kind
 		status = $_.status
+		market = $_.market
 		document = $_.document
 		url = $_.url
 		archiveId = $_.archiveId

@@ -5,6 +5,8 @@ import { verifiedFacts } from "../data/verified-facts";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const sourceMap = new Map(sources.map((source) => [source.id, source]));
+const ukFacts = facts.filter((fact) => fact.market === "UK");
+const mismatchedFacts = facts.filter((fact) => fact.market !== "UK");
 ---
 
 <BaseLayout
@@ -23,11 +25,11 @@ const sourceMap = new Map(sources.map((source) => [source.id, source]));
 	<section aria-labelledby="facts-heading">
 		<div class="section-heading">
 			<h2 id="facts-heading">Available UK brochure facts</h2>
-			<p>{facts.length} source records</p>
+			<p>{ukFacts.length} UK source records</p>
 		</div>
 		<div class="facts-grid">
 			{
-				facts.map((fact) => {
+				ukFacts.map((fact) => {
 					const source = sourceMap.get(fact.sourceId);
 					return (
 						<article>
@@ -75,6 +77,33 @@ const sourceMap = new Map(sources.map((source) => [source.id, source]));
 						</article>
 					);
 				})
+			}
+		</div>
+	</section>
+
+	<section aria-labelledby="mismatch-heading">
+		<div class="section-heading">
+			<h2 id="mismatch-heading">Market mismatches</h2>
+			<p>Excluded from UK claims</p>
+		</div>
+		<div class="facts-grid">
+			{
+				mismatchedFacts.map((fact) => (
+					<article>
+						<p class="fact-year">{fact.modelYear}</p>
+						<h3>{fact.variant}</h3>
+						<p>
+							<strong>Archive market:</strong> {fact.market}
+						</p>
+						<p>
+							<strong>Status:</strong> Market mismatch
+						</p>
+						<p>
+							The 2006 brochure footer identifies the Republic of Ireland
+							and Universal Honda Limited in Dublin.
+						</p>
+					</article>
+				))
 			}
 		</div>
 	</section>

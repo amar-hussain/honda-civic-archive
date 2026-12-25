@@ -4,6 +4,7 @@
     "sourceId": "uk-civic-1975-civic-1200-1500",
     "modelYear": 1975,
     "variant": "Civic 1200 & 1500",
+    "market": "UK",
     "bodyStyles": [],
     "bodyStyle": "unknown",
     "trimCandidates": [],
@@ -23,6 +24,7 @@
     "sourceId": "uk-civic-1978-civic",
     "modelYear": 1978,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [],
     "bodyStyle": "unknown",
     "trimCandidates": [],
@@ -42,6 +44,7 @@
     "sourceId": "uk-civic-1979-civic",
     "modelYear": 1979,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [],
     "bodyStyle": "unknown",
     "trimCandidates": [],
@@ -61,6 +64,7 @@
     "sourceId": "uk-civic-1981-civic",
     "modelYear": 1981,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [],
     "bodyStyle": "unknown",
     "trimCandidates": [],
@@ -80,6 +84,7 @@
     "sourceId": "uk-civic-2001-civic-type-r",
     "modelYear": 2001,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback"
     ],
@@ -103,6 +108,7 @@
     "sourceId": "uk-civic-2003-civic-type-r",
     "modelYear": 2003,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback"
     ],
@@ -126,6 +132,7 @@
     "sourceId": "uk-civic-2005-civic",
     "modelYear": 2005,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback",
       "4-door sedan",
@@ -175,6 +182,7 @@
     "sourceId": "uk-civic-2005-civic-type-r",
     "modelYear": 2005,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback"
     ],
@@ -201,6 +209,7 @@
     "sourceId": "uk-civic-2006-civic-sedan",
     "modelYear": 2006,
     "variant": "Civic Sedan",
+    "market": "IE",
     "bodyStyles": [
       "4-door sedan"
     ],
@@ -217,7 +226,7 @@
     ],
     "textExtractionStatus": "found",
     "textCharacterCount": 17359,
-    "extractionStatus": "archive-listing-and-pdf-text",
+    "extractionStatus": "market-mismatch",
     "notes": [
       "Variant and model year extracted from the archive listing.",
       "Text facts are extracted from the private PDF only.",
@@ -229,6 +238,7 @@
     "sourceId": "uk-civic-2007-civic",
     "modelYear": 2007,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback",
       "5-door hatchback"
@@ -273,6 +283,7 @@
     "sourceId": "uk-civic-2007-civic-hybrid",
     "modelYear": 2007,
     "variant": "Civic Hybrid",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -303,6 +314,7 @@
     "sourceId": "uk-civic-2007-civic-type-r",
     "modelYear": 2007,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback"
     ],
@@ -332,6 +344,7 @@
     "sourceId": "uk-civic-2007-civic-type-s",
     "modelYear": 2007,
     "variant": "Civic Type S",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback"
     ],
@@ -362,6 +375,7 @@
     "sourceId": "uk-civic-2008-civic-hybrid",
     "modelYear": 2008,
     "variant": "Civic Hybrid",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -395,6 +409,7 @@
     "sourceId": "uk-civic-2009-civic-5-door",
     "modelYear": 2009,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -440,6 +455,7 @@
     "sourceId": "uk-civic-2009-civic-type-s",
     "modelYear": 2009,
     "variant": "Civic Type S",
+    "market": "UK",
     "bodyStyles": [
       "3-door hatchback"
     ],
@@ -474,6 +490,7 @@
     "sourceId": "uk-civic-2012-civic-5-door",
     "modelYear": 2012,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -510,6 +527,7 @@
     "sourceId": "uk-civic-2014-civic-tourer",
     "modelYear": 2014,
     "variant": "Civic Tourer",
+    "market": "UK",
     "bodyStyles": [
       "estate"
     ],
@@ -545,6 +563,7 @@
     "sourceId": "uk-civic-2015-civic-5-door",
     "modelYear": 2015,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -584,6 +603,7 @@
     "sourceId": "uk-civic-2015-civic-tourer",
     "modelYear": 2015,
     "variant": "Civic Tourer",
+    "market": "UK",
     "bodyStyles": [
       "estate"
     ],
@@ -619,6 +639,7 @@
     "sourceId": "uk-civic-2015-civic-type-r",
     "modelYear": 2015,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -651,6 +672,7 @@
     "sourceId": "uk-civic-2016-civic-5-door",
     "modelYear": 2016,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -687,6 +709,7 @@
     "sourceId": "uk-civic-2016-civic-tourer",
     "modelYear": 2016,
     "variant": "Civic Tourer",
+    "market": "UK",
     "bodyStyles": [
       "estate"
     ],
@@ -722,6 +745,7 @@
     "sourceId": "uk-civic-2017-civic-5-door",
     "modelYear": 2017,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -750,6 +774,7 @@
     "sourceId": "uk-civic-2017-civic-type-r",
     "modelYear": 2017,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -775,6 +800,7 @@
     "sourceId": "uk-civic-2018-civic-sedan",
     "modelYear": 2018,
     "variant": "Civic Sedan",
+    "market": "UK",
     "bodyStyles": [
       "4-door sedan"
     ],
@@ -806,6 +832,7 @@
     "sourceId": "uk-civic-2019-civic-5-door",
     "modelYear": 2019,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -839,6 +866,7 @@
     "sourceId": "uk-civic-2019-civic-sedan",
     "modelYear": 2019,
     "variant": "Civic Sedan",
+    "market": "UK",
     "bodyStyles": [
       "4-door sedan"
     ],
@@ -870,6 +898,7 @@
     "sourceId": "uk-civic-2019-civic-type-r",
     "modelYear": 2019,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -897,6 +926,7 @@
     "sourceId": "uk-civic-2020-civic-type-r",
     "modelYear": 2020,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -924,6 +954,7 @@
     "sourceId": "uk-civic-2021-civic-5-door",
     "modelYear": 2021,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -956,6 +987,7 @@
     "sourceId": "uk-civic-2022-civic-5-door",
     "modelYear": 2022,
     "variant": "Civic 5 Door",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -980,6 +1012,7 @@
     "sourceId": "uk-civic-2025-civic-alternate",
     "modelYear": 2025,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -1005,6 +1038,7 @@
     "sourceId": "uk-civic-2025-civic",
     "modelYear": 2025,
     "variant": "Civic",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],
@@ -1030,6 +1064,7 @@
     "sourceId": "uk-civic-2025-civic-type-r",
     "modelYear": 2025,
     "variant": "Civic Type R",
+    "market": "UK",
     "bodyStyles": [
       "5-door hatchback"
     ],

@@ -41,6 +41,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.saloon1995To1999,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic 4-dr Saloon 1995-1999 UK Market Sales Brochure 1.5 LSi & 1.6 VTi",
 		url:
@@ -59,6 +60,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.fiveDoor1995To1996,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic 5-dr 1995-1996 UK Market Sales Brochure 1.4i 1.5i VTEC-E 1.6i LS SR",
 		url:
@@ -77,6 +79,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.fiveDoor1996,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic 5-dr 1996 UK Market Sales Brochure 1.6 SR, 1.6 LS, 1.5 VTEC-E & 1.4i",
 		url:
@@ -95,6 +98,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.fiveDoor1997To1999,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic 5-dr 1997-1999 UK Market Sales Brochure VTi, ES, LS, TD, 1.5i, 1.4i",
 		url:
@@ -113,6 +117,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.fiveDoor1999To2000,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic 5-dr 1999-2000 UK Market Sales Brochure 1.4i 1.5 VTEC 1.6i VTEC 1.8",
 		url:
@@ -131,6 +136,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.aerodeck1998To1999,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic Aerodeck 1998-1999 UK Market Sales Brochure 1.5 LS 1.6 LS ES 1.8 VTi",
 		url:
@@ -149,6 +155,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.aerodeck1999To2000,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic Aerodeck 1999-2000 UK Market Sales Brochure 1.6 LS, 1.6i ES, 1.8 VTi",
 		url:
@@ -167,6 +174,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.coupe1995To1998,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic Coupe 1995-1998 UK Market Sales Brochure 1.6i LS & 1.6i SR",
 		url:
@@ -185,6 +193,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.coupe1998To1999,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic Coupe 1998-1999 UK Market Sales Brochure 1.6i LS & SR",
 		url:
@@ -203,6 +212,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.threeDoor1999To2001,
 		kind: "brochure",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Civic 3-dr 1999-2001 UK Market Sales Brochure 1.4i SE, Sport & 1.6 VTi",
 		url:
@@ -221,6 +231,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.priceList1999,
 		kind: "price-list",
 		status: "listing-lead",
+		market: "UK",
 		document:
 			"Honda Price List Brochure 1999 NSX S2000 Integra Type R Prelude Civic VTI Jordan",
 		url:
@@ -239,6 +250,7 @@ export const catalogueSources: CatalogueSource[] = [
 		id: sourceIds.typeR2001,
 		kind: "brochure",
 		status: "document-found",
+		market: "UK",
 		document: "Honda Civic Type R 2001 UK Brochure",
 		url:
 			"https://autocatalogarchive.com/wp-content/uploads/2016/09/Honda-Civic-Type-R-2001-UK.pdf",
