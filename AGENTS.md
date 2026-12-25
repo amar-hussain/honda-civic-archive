@@ -98,7 +98,8 @@ Use a status such as `unverified`, `source-found`, `verified`, or
 - Keep original source documents outside the public website output.
 - Run `scripts/build-source-manifest.ps1`,
   `scripts/download-private-sources.ps1`, and
-  `scripts/extract-source-metadata.py` when refreshing source records.
+  `scripts/extract-source-metadata.py` and
+  `scripts/extract-source-facts.py` when refreshing source records.
 - Keep processed website images in the public asset directory.
 - Add tests for data validation and source completeness.
 - Run the smallest relevant validation command before committing.

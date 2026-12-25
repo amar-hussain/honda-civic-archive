@@ -4,489 +4,1054 @@
     "sourceId": "uk-civic-1975-civic-1200-1500",
     "modelYear": 1975,
     "variant": "Civic 1200 & 1500",
+    "bodyStyles": [],
     "bodyStyle": "unknown",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [],
+    "gearboxes": [],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 11,
+    "extractionStatus": "archive-listing-only",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "none",
-    "textCharacterCount": 11
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-1978-civic-facts",
     "sourceId": "uk-civic-1978-civic",
     "modelYear": 1978,
     "variant": "Civic",
+    "bodyStyles": [],
     "bodyStyle": "unknown",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [],
+    "gearboxes": [],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 13,
+    "extractionStatus": "archive-listing-only",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "none",
-    "textCharacterCount": 13
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-1979-civic-facts",
     "sourceId": "uk-civic-1979-civic",
     "modelYear": 1979,
     "variant": "Civic",
+    "bodyStyles": [],
     "bodyStyle": "unknown",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [],
+    "gearboxes": [],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 19,
+    "extractionStatus": "archive-listing-only",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "none",
-    "textCharacterCount": 19
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-1981-civic-facts",
     "sourceId": "uk-civic-1981-civic",
     "modelYear": 1981,
     "variant": "Civic",
+    "bodyStyles": [],
     "bodyStyle": "unknown",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [],
+    "gearboxes": [],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 7,
+    "extractionStatus": "archive-listing-only",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "none",
-    "textCharacterCount": 7
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2001-civic-type-r-facts",
     "sourceId": "uk-civic-2001-civic-type-r",
     "modelYear": 2001,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "3-door hatchback"
+    ],
     "bodyStyle": "3-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [],
+    "gearboxes": [],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 143,
+    "extractionStatus": "archive-listing-only",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 143
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2003-civic-type-r-facts",
     "sourceId": "uk-civic-2003-civic-type-r",
     "modelYear": 2003,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "3-door hatchback"
+    ],
     "bodyStyle": "3-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [],
+    "gearboxes": [],
+    "textExtractionStatus": "none",
+    "textCharacterCount": 557,
+    "extractionStatus": "archive-listing-only",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 557
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2005-civic-facts",
     "sourceId": "uk-civic-2005-civic",
     "modelYear": 2005,
     "variant": "Civic",
-    "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "bodyStyles": [
+      "3-door hatchback",
+      "4-door sedan",
+      "5-door hatchback"
+    ],
+    "bodyStyle": "unknown",
+    "trimCandidates": [
+      "2.0 i-VTEC Type-S",
+      "1.6i VTEC Sport",
+      "1.6 Sport",
+      "2.0 i-VTEC Type-R",
+      "1.4i S",
+      "1.4i SE",
+      "1.6i SE",
+      "1.7i SE",
+      "1.6 VTEC Sport",
+      "1.6i VTEC SE",
+      "2.0 i-VTEC S",
+      "1.6i VTEC Executive",
+      "2.0 Type-S",
+      "1.4 IMA Executive"
+    ],
+    "engines": [
+      "1.7",
+      "1.4",
+      "1.6",
+      "2.0 i-VTEC",
+      "1.6i",
+      "2.0",
+      "1.4i",
+      "1.7i",
+      "1.6 VTEC",
+      "1.4 IMA"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 80251,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 80251
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2005-civic-type-r-facts",
     "sourceId": "uk-civic-2005-civic-type-r",
     "modelYear": 2005,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "3-door hatchback"
+    ],
     "bodyStyle": "3-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [
+      "2.0",
+      "2.0 i-VTEC"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 25986,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 25986
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2006-civic-sedan-facts",
     "sourceId": "uk-civic-2006-civic-sedan",
     "modelYear": 2006,
     "variant": "Civic Sedan",
+    "bodyStyles": [
+      "4-door sedan"
+    ],
     "bodyStyle": "4-door sedan",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.8 i-VTEC SE"
+    ],
+    "engines": [
+      "1.8 i-VTEC",
+      "1.6"
+    ],
+    "gearboxes": [
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 17359
+    "textCharacterCount": 17359,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2007-civic-facts",
     "sourceId": "uk-civic-2007-civic",
     "modelYear": 2007,
     "variant": "Civic",
-    "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "bodyStyles": [
+      "3-door hatchback",
+      "5-door hatchback"
+    ],
+    "bodyStyle": "unknown",
+    "trimCandidates": [
+      "1.8 i-VTEC EX",
+      "1.4 i-DSI SE",
+      "1.8 i-VTEC SE",
+      "2.2 i-CTDi SE",
+      "1.8 i-VTEC Sport",
+      "2.2 i-CTDi Sport",
+      "1.8 i-VTEC ES",
+      "2.2 i-CTDi ES",
+      "2.2 i-CTDi EX"
+    ],
+    "engines": [
+      "1.8 i-VTEC",
+      "2.2 i-CTDi",
+      "1.4 i-DSI",
+      "2.0",
+      "1.6",
+      "2.2",
+      "1.4"
+    ],
+    "gearboxes": [
+      "6-speed manual",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 45294
+    "textCharacterCount": 45294,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2007-civic-hybrid-facts",
     "sourceId": "uk-civic-2007-civic-hybrid",
     "modelYear": 2007,
     "variant": "Civic Hybrid",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.4 IMA ES",
+      "1.4 IMA EX"
+    ],
+    "engines": [
+      "1.4 IMA",
+      "1.4 i-DSI",
+      "1.4"
+    ],
+    "gearboxes": [
+      "CVT"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 42734
+    "textCharacterCount": 42734,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2007-civic-type-r-facts",
     "sourceId": "uk-civic-2007-civic-type-r",
     "modelYear": 2007,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "3-door hatchback"
+    ],
     "bodyStyle": "3-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [
+      "1.5",
+      "2.2",
+      "2.0",
+      "2.0 i-VTEC",
+      "1.4"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 33627,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 33627
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2007-civic-type-s-facts",
     "sourceId": "uk-civic-2007-civic-type-s",
     "modelYear": 2007,
     "variant": "Civic Type S",
+    "bodyStyles": [
+      "3-door hatchback"
+    ],
     "bodyStyle": "3-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "Type S"
+    ],
+    "engines": [
+      "1.8 i-VTEC",
+      "2.0",
+      "1.6",
+      "2.2",
+      "2.2 i-CTDi",
+      "1.4"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 38475,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 38475
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2008-civic-hybrid-facts",
     "sourceId": "uk-civic-2008-civic-hybrid",
     "modelYear": 2008,
     "variant": "Civic Hybrid",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.4 IMA EX",
+      "1.4 ES",
+      "1.4 IMA ES"
+    ],
+    "engines": [
+      "1.4 IMA",
+      "1.4 i-DSI",
+      "1.6",
+      "1.0",
+      "1.4"
+    ],
+    "gearboxes": [
+      "CVT"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 42222
+    "textCharacterCount": 42222,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2009-civic-5-door-facts",
     "sourceId": "uk-civic-2009-civic-5-door",
     "modelYear": 2009,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.8 i-VTEC ES",
+      "2.2 i-CTDi EX",
+      "1.8 i-VTEC EX",
+      "1.4 i-VTEC SE",
+      "1.8 i-VTEC SE",
+      "2.2 i-CTDi SE",
+      "2.2 i-CTDi ES",
+      "1.4 SE",
+      "2.2 SE",
+      "2.2 ES",
+      "2.2 EX"
+    ],
+    "engines": [
+      "1.8 i-VTEC",
+      "2.2 i-CTDi",
+      "1.8",
+      "2.2",
+      "1.4 i-VTEC",
+      "1.6",
+      "1.4"
+    ],
+    "gearboxes": [
+      "6-speed manual",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 43258
+    "textCharacterCount": 43258,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2009-civic-type-s-facts",
     "sourceId": "uk-civic-2009-civic-type-s",
     "modelYear": 2009,
     "variant": "Civic Type S",
+    "bodyStyles": [
+      "3-door hatchback"
+    ],
     "bodyStyle": "3-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "Type S"
+    ],
+    "engines": [
+      "1.8",
+      "1.4 i-VTEC",
+      "1.8 i-VTEC",
+      "1.6",
+      "2.2 i-CTDi",
+      "1.4",
+      "2.2"
+    ],
+    "gearboxes": [
+      "6-speed manual",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 34124
+    "textCharacterCount": 34124,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2012-civic-5-door-facts",
     "sourceId": "uk-civic-2012-civic-5-door",
     "modelYear": 2012,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.8 i-VTEC EX",
+      "1.8 i-VTEC Executive",
+      "1.8 i-VTEC SE",
+      "1.8 i-VTEC S",
+      "1.8 i-VTEC ES",
+      "1.4 i-VTEC S",
+      "2.2 i-DTEC S"
+    ],
+    "engines": [
+      "1.8 i-VTEC",
+      "2.2 i-DTEC",
+      "1.4 i-VTEC"
+    ],
+    "gearboxes": [
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 29841
+    "textCharacterCount": 29841,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2014-civic-tourer-facts",
     "sourceId": "uk-civic-2014-civic-tourer",
     "modelYear": 2014,
     "variant": "Civic Tourer",
+    "bodyStyles": [
+      "estate"
+    ],
     "bodyStyle": "estate",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.6 i-DTEC EX",
+      "1.8 i-VTEC S",
+      "1.8 i-VTEC SE",
+      "1.8 i-VTEC SR",
+      "1.8 i-VTEC EX"
+    ],
+    "engines": [
+      "1.6 i-DTEC",
+      "1.8 i-VTEC",
+      "1.8",
+      "1.6"
+    ],
+    "gearboxes": [
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 47388
+    "textCharacterCount": 47388,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2015-civic-5-door-facts",
     "sourceId": "uk-civic-2015-civic-5-door",
     "modelYear": 2015,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.6 i-DTEC Sport",
+      "1.8 i-VTEC EX",
+      "1.8 i-VTEC Executive",
+      "1.6 i-VTEC EX",
+      "1.6 i-DTEC EX",
+      "1.8 i-DTEC SE",
+      "1.8 i-DTEC SR"
+    ],
+    "engines": [
+      "1.6 i-DTEC",
+      "1.8 i-VTEC",
+      "1.4 i-VTEC",
+      "1.6 i-VTEC",
+      "1.8 i-DTEC",
+      "2.4"
+    ],
+    "gearboxes": [
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 50495
+    "textCharacterCount": 50495,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2015-civic-tourer-facts",
     "sourceId": "uk-civic-2015-civic-tourer",
     "modelYear": 2015,
     "variant": "Civic Tourer",
+    "bodyStyles": [
+      "estate"
+    ],
     "bodyStyle": "estate",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.6 i-DTEC EX",
+      "1.6 i-DTEC Executive",
+      "1.8 i-VTEC EX",
+      "1.6 i-DTEC Sport"
+    ],
+    "engines": [
+      "1.6 i-DTEC",
+      "1.8 i-VTEC",
+      "1.6",
+      "1.8",
+      "2.4"
+    ],
+    "gearboxes": [
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 48052
+    "textCharacterCount": 48052,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2015-civic-type-r-facts",
     "sourceId": "uk-civic-2015-civic-type-r",
     "modelYear": 2015,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "1.6 i-DTEC Sport",
+      "1.8 i-VTEC EX",
+      "1.6 i-DTEC EX",
+      "Type R"
+    ],
+    "engines": [
+      "2.0",
+      "2.0 i-VTEC",
+      "2.2",
+      "1.6 i-DTEC",
+      "1.8 i-VTEC"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 20637,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 20637
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2016-civic-5-door-facts",
     "sourceId": "uk-civic-2016-civic-5-door",
     "modelYear": 2016,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.6 i-DTEC Sport",
+      "1.8 i-VTEC SR",
+      "1.6 i-VTEC SR",
+      "1.6 i-DTEC SR",
+      "1.6 i-DTEC SE"
+    ],
+    "engines": [
+      "1.6 i-DTEC",
+      "1.8 i-VTEC",
+      "1.4 i-VTEC",
+      "1.6 i-VTEC",
+      "2.4"
+    ],
+    "gearboxes": [
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 42152
+    "textCharacterCount": 42152,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2016-civic-tourer-facts",
     "sourceId": "uk-civic-2016-civic-tourer",
     "modelYear": 2016,
     "variant": "Civic Tourer",
+    "bodyStyles": [
+      "estate"
+    ],
     "bodyStyle": "estate",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "1.6 i-DTEC SR",
+      "1.6 i-DTEC Executive",
+      "1.8 i-VTEC SR",
+      "1.6 i-DTEC Sport"
+    ],
+    "engines": [
+      "1.6 i-DTEC",
+      "1.8 i-VTEC",
+      "1.6",
+      "1.8",
+      "2.4"
+    ],
+    "gearboxes": [
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 41962
+    "textCharacterCount": 41962,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2017-civic-5-door-facts",
     "sourceId": "uk-civic-2017-civic-5-door",
     "modelYear": 2017,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [],
+    "engines": [
+      "2.2"
+    ],
+    "gearboxes": [
+      "6-speed manual",
+      "CVT",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 39694
+    "textCharacterCount": 39694,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2017-civic-type-r-facts",
     "sourceId": "uk-civic-2017-civic-type-r",
     "modelYear": 2017,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [
+      "2.0 VTEC"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 1444,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 1444
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2018-civic-sedan-facts",
     "sourceId": "uk-civic-2018-civic-sedan",
     "modelYear": 2018,
     "variant": "Civic Sedan",
+    "bodyStyles": [
+      "4-door sedan"
+    ],
     "bodyStyle": "4-door sedan",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [],
+    "engines": [
+      "1.0 VTEC",
+      "1.6 i-DTEC",
+      "2.2",
+      "1.5 VTEC"
+    ],
+    "gearboxes": [
+      "6-speed manual",
+      "CVT",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 32785
+    "textCharacterCount": 32785,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2019-civic-5-door-facts",
     "sourceId": "uk-civic-2019-civic-5-door",
     "modelYear": 2019,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [],
+    "engines": [
+      "1.5",
+      "1.0 VTEC",
+      "1.6 i-DTEC",
+      "2.2",
+      "1.0",
+      "1.6",
+      "1.5 VTEC"
+    ],
+    "gearboxes": [
+      "CVT",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 55903
+    "textCharacterCount": 55903,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2019-civic-sedan-facts",
     "sourceId": "uk-civic-2019-civic-sedan",
     "modelYear": 2019,
     "variant": "Civic Sedan",
+    "bodyStyles": [
+      "4-door sedan"
+    ],
     "bodyStyle": "4-door sedan",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [],
+    "engines": [
+      "1.0 VTEC",
+      "1.6 i-DTEC",
+      "2.2",
+      "1.5 VTEC"
+    ],
+    "gearboxes": [
+      "6-speed manual",
+      "CVT",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 34095
+    "textCharacterCount": 34095,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2019-civic-type-r-facts",
     "sourceId": "uk-civic-2019-civic-type-r",
     "modelYear": 2019,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [
+      "2.0 VTEC"
+    ],
+    "gearboxes": [
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 19105
+    "textCharacterCount": 19105,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2020-civic-type-r-facts",
     "sourceId": "uk-civic-2020-civic-type-r",
     "modelYear": 2020,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [
+      "2.0 VTEC"
+    ],
+    "gearboxes": [
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 23222
+    "textCharacterCount": 23222,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2021-civic-5-door-facts",
     "sourceId": "uk-civic-2021-civic-5-door",
     "modelYear": 2021,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [],
+    "engines": [
+      "1.0 VTEC",
+      "1.5 VTEC",
+      "1.0",
+      "1.5",
+      "2.2",
+      "2.0"
+    ],
+    "gearboxes": [
+      "CVT",
+      "automatic",
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 44437
+    "textCharacterCount": 44437,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2022-civic-5-door-facts",
     "sourceId": "uk-civic-2022-civic-5-door",
     "modelYear": 2022,
     "variant": "Civic 5 Door",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [
+      "2.0",
+      "2.2"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 41243,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 41243
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2025-civic-alternate-facts",
     "sourceId": "uk-civic-2025-civic-alternate",
     "modelYear": 2025,
     "variant": "Civic",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [
+      "2.0",
+      "1.0",
+      "2.2"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 22336,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 22336
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2025-civic-facts",
     "sourceId": "uk-civic-2025-civic",
     "modelYear": 2025,
     "variant": "Civic",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
+    "trimCandidates": [],
+    "engines": [
+      "2.0",
+      "1.0",
+      "2.2"
+    ],
+    "gearboxes": [],
+    "textExtractionStatus": "found",
+    "textCharacterCount": 22336,
+    "extractionStatus": "archive-listing-and-pdf-text",
     "notes": [
       "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
-    ],
-    "textExtractionStatus": "found",
-    "textCharacterCount": 22336
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   },
   {
     "id": "uk-civic-2025-civic-type-r-facts",
     "sourceId": "uk-civic-2025-civic-type-r",
     "modelYear": 2025,
     "variant": "Civic Type R",
+    "bodyStyles": [
+      "5-door hatchback"
+    ],
     "bodyStyle": "5-door hatchback",
-    "extractionStatus": "archive-listing-and-pdf-metadata",
-    "notes": [
-      "Variant and model year extracted from the archive listing.",
-      "Body style is derived only when explicit or reliably implied."
+    "trimCandidates": [
+      "Type R"
+    ],
+    "engines": [
+      "2.0",
+      "1.6",
+      "2.0 VTEC"
+    ],
+    "gearboxes": [
+      "manual"
     ],
     "textExtractionStatus": "found",
-    "textCharacterCount": 19833
+    "textCharacterCount": 19833,
+    "extractionStatus": "archive-listing-and-pdf-text",
+    "notes": [
+      "Variant and model year extracted from the archive listing.",
+      "Text facts are extracted from the private PDF only.",
+      "Candidates remain unverified until checked against the source page."
+    ]
   }
 ]

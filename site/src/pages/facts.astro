@@ -33,8 +33,28 @@ const sourceMap = new Map(sources.map((source) => [source.id, source]));
 							<p class="fact-year">{fact.modelYear}</p>
 							<h3>{fact.variant}</h3>
 							<p>
-								<strong>Body style:</strong>{" "}
-								{fact.bodyStyle}
+								<strong>Body styles:</strong>{" "}
+								{fact.bodyStyles.length
+									? fact.bodyStyles.join(", ")
+									: "Not extracted"}
+							</p>
+							<p>
+								<strong>Trims:</strong>{" "}
+								{fact.trimCandidates.length
+									? fact.trimCandidates.join(", ")
+									: "Not extracted"}
+							</p>
+							<p>
+								<strong>Engines:</strong>{" "}
+								{fact.engines.length
+									? fact.engines.join(", ")
+									: "Not extracted"}
+							</p>
+							<p>
+								<strong>Gearboxes:</strong>{" "}
+								{fact.gearboxes.length
+									? fact.gearboxes.join(", ")
+									: "Not extracted"}
 							</p>
 							<p>
 								<strong>Extraction:</strong>{" "}

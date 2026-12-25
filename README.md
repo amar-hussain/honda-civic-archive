@@ -49,7 +49,9 @@ Run from the repository root:
 ```powershell
 PowerShell -ExecutionPolicy Bypass -File .\scripts\build-source-manifest.ps1
 PowerShell -ExecutionPolicy Bypass -File .\scripts\download-private-sources.ps1
+python -m pip install -r scripts\requirements.txt
 python scripts/extract-source-metadata.py
+python scripts/extract-source-facts.py
 ```
 
 The private source directory is ignored by Git. The public source manifest

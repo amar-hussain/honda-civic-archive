@@ -62,6 +62,11 @@ test("the public UK source manifest and facts stay aligned", () => {
 
 	for (const fact of sourceFacts) {
 		assert.ok(sourceIdsInManifest.has(fact.sourceId));
-		assert.equal(fact.extractionStatus, "archive-listing-and-pdf-metadata");
+		assert.ok(
+			[
+				"archive-listing-and-pdf-text",
+				"archive-listing-only",
+			].includes(fact.extractionStatus),
+		);
 	}
 });
