@@ -1,0 +1,14 @@
+---
+import {
+	formatVerificationStatus,
+	type VerificationStatus,
+} from "../lib/catalogue";
+
+interface Props {
+	status: VerificationStatus;
+}
+
+const { status } = Astro.props;
+---
+
+<span class={`status status-${status}`}>{formatVerificationStatus(status)}</span>

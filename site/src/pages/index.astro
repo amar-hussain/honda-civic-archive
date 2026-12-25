@@ -1,0 +1,88 @@
+---
+import StatusBadge from "../components/StatusBadge.astro";
+import { civic1995To2000 } from "../data/civic-1995-2000";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const preFacelift = civic1995To2000.filter(
+	(record) => record.faceliftStatus === "pre-facelift",
+);
+const facelift = civic1995To2000.filter(
+	(record) => record.faceliftStatus === "facelift",
+);
+---
+
+<BaseLayout
+	title="Honda Civic UK Archive - 1995 to 2000"
+	description="A draft, evidence-led timeline of UK-market Honda Civic model years from 1995 to 2000."
+>
+	<section class="hero">
+		<p class="eyebrow">UK market · 1995–2000 · First milestone</p>
+		<h1>Honda Civic UK timeline</h1>
+		<p>
+			A draft catalogue of the sixth-generation Civic. The timeline is
+			complete, but brochure and image evidence has not yet been added.
+		</p>
+	</section>
+
+	<section aria-labelledby="timeline-heading">
+		<div class="section-heading">
+			<h2 id="timeline-heading">Model-year timeline</h2>
+			<p>Draft records are intentionally marked as needing review.</p>
+		</div>
+
+		<div class="timeline">
+			{
+				civic1995To2000.map((record) => (
+					<article class="timeline-card">
+						<div>
+							<p class="year">{record.modelYear}</p>
+							<h3>{record.generation}</h3>
+							<p class="phase">
+								{record.faceliftStatus === "facelift"
+									? "Facelift period"
+									: "Pre-facelift period"}
+							</p>
+						</div>
+						<StatusBadge status={record.verificationStatus} />
+						<div class="pending">
+							<p>
+								<strong>Body styles:</strong>{" "}
+								{record.bodyStyles.length
+									? record.bodyStyles.join(", ")
+									: "Evidence pending"}
+							</p>
+							<p>
+								<strong>Trims:</strong>{" "}
+								{record.trimCandidates.length
+									? record.trimCandidates.join(", ")
+									: "Evidence pending"}
+							</p>
+							<p>
+								<strong>Source:</strong> {record.source.document}
+							</p>
+						</div>
+					</article>
+				))
+			}
+		</div>
+	</section>
+
+	<section aria-labelledby="compare-heading">
+		<div class="section-heading">
+			<h2 id="compare-heading">Trim comparison</h2>
+			<p>Comparison is paused until UK brochure evidence is available.</p>
+		</div>
+		<div class="comparison">
+			<div>
+				<h3>Pre-facelift</h3>
+				<p>{preFacelift.map((record) => record.modelYear).join(", ")}</p>
+				<p class="pending-text">Trim details pending source</p>
+			</div>
+			<div>
+				<h3>Facelift</h3>
+				<p>{facelift.map((record) => record.modelYear).join(", ")}</p>
+				<p class="pending-text">Trim details pending source</p>
+			</div>
+		</div>
+	</section>
+</BaseLayout>

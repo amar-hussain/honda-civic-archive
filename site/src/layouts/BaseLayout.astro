@@ -1,0 +1,39 @@
+---
+import "../styles/global.css";
+
+interface Props {
+	title: string;
+	description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="description" content={description} />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="/">Honda Civic Archive</a>
+			<nav aria-label="Main navigation">
+				<a href="/">Timeline</a>
+				<a href="/sources/">Sources</a>
+			</nav>
+		</header>
+		<main>
+			<slot />
+		</main>
+		<footer>
+			<p>
+				A UK-focused, evidence-led catalogue. Records marked “Needs review”
+				are draft timeline entries, not verified specifications.
+			</p>
+		</footer>
+	</body>
+</html>
