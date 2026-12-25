@@ -2,7 +2,10 @@ import assert from "node:assert/strict";
 import test from "node:test";
 
 import { civic1995To2000 } from "../src/data/civic-1995-2000.ts";
-import { catalogueSources } from "../src/data/sources.ts";
+import {
+	catalogueSources,
+	sourceIds,
+} from "../src/data/sources.ts";
 import { validateCatalogue } from "../src/lib/catalogue.ts";
 
 test("the 1995-2000 draft catalogue validates", () => {
@@ -23,4 +26,15 @@ test("verified records require source and rights evidence", () => {
 	assert.match(issues[0].message, /source id/);
 	assert.match(issues[1].message, /source URL or archive id/);
 	assert.match(issues[2].message, /rights status/);
+});
+
+test("the 2001 UK Type R PDF is recorded as a found document", () => {
+	const source = catalogueSources.find(
+		(candidate) => candidate.id === sourceIds.typeR2001,
+	);
+
+	assert.ok(source);
+	assert.equal(source.status, "document-found");
+	assert.match(source.url, /Honda-Civic-Type-R-2001-UK\.pdf$/);
+	assert.equal(source.rightsStatus, "permission-required");
 });

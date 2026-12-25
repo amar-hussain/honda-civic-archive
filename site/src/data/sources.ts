@@ -23,6 +23,8 @@ export const sourceIds = {
 		"uk-civic-3dr-1999-2001",
 	priceList1999:
 		"uk-honda-price-list-1999",
+	typeR2001:
+		"uk-civic-type-r-2001",
 } as const;
 
 export const catalogueSources: CatalogueSource[] = [
@@ -222,6 +224,24 @@ export const catalogueSources: CatalogueSource[] = [
 			"Commercial listing for a 1999 Honda price list.",
 			"The listing indicates that the Civic VTi is included.",
 			"Document not acquired; rights not assessed.",
+		],
+	},
+	{
+		id: sourceIds.typeR2001,
+		kind: "brochure",
+		status: "document-found",
+		document: "Honda Civic Type R 2001 UK Brochure",
+		url:
+			"https://autocatalogarchive.com/wp-content/uploads/2016/09/Honda-Civic-Type-R-2001-UK.pdf",
+		archiveId: null,
+		captureDate: null,
+		page: null,
+		rightsStatus: "permission-required",
+		notes: [
+			"Direct PDF found on Auto Catalog Archive.",
+			"Downloaded and inspected; the document contains 8 pages.",
+			"UK brochure content confirmed from the cover and UK dealer details.",
+			"Rights and licence remain to be assessed before publication.",
 		],
 	},
 ];
