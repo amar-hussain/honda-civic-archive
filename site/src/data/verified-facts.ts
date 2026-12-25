@@ -37,7 +37,7 @@ export const verifiedFacts: VerifiedFact[] = [
 			"2.0 i-VTEC",
 		],
 		gearboxes: ["5-speed manual", "6-speed manual", "4-speed automatic"],
-		sourcePages: [18, 22],
+		sourcePages: [17, 21],
 		verificationStatus: "verified",
 		notes: [
 			"Model line-up verified on brochure page 18.",
@@ -64,7 +64,7 @@ export const verifiedFacts: VerifiedFact[] = [
 			"2.0 i-VTEC",
 		],
 		gearboxes: ["5-speed manual", "4-speed automatic"],
-		sourcePages: [29, 33],
+		sourcePages: [28, 32],
 		verificationStatus: "verified",
 		notes: [
 			"Model line-up verified on brochure page 29.",
@@ -79,7 +79,7 @@ export const verifiedFacts: VerifiedFact[] = [
 		trims: ["1.4 IMA Executive"],
 		engines: ["1.4 IMA"],
 		gearboxes: ["5-speed manual"],
-		sourcePages: [39, 41],
+		sourcePages: [34, 40],
 		verificationStatus: "verified",
 		notes: [
 			"Model line-up verified on brochure page 39.",
