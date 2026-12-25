@@ -1,22 +1,14 @@
-## Development
+# Honda Civic Archive Site - AI Instructions
 
-When starting the dev server, use background mode:
+Read the repository-level [AGENTS.md](../AGENTS.md) before making changes.
+It is the authoritative project handoff and contains the scope, data model,
+evidence rules, rights rules, verification requirements, and current
+milestone.
 
-```
-astro dev --background
-```
+When working inside this `site/` directory:
 
-Manage the background server with `astro dev stop`, `astro dev status`, and `astro dev logs`.
-
-## Documentation
-
-Full documentation: https://docs.astro.build
-
-Consult these guides before working on related tasks:
-
-- [Adding pages, dynamic routes, or middleware](https://docs.astro.build/en/guides/routing/)
-- [Working with Astro components](https://docs.astro.build/en/basics/astro-components/)
-- [Using React, Vue, Svelte, or other framework components](https://docs.astro.build/en/guides/framework-components/)
-- [Adding or managing content](https://docs.astro.build/en/guides/content-collections/)
-- [Adding styles or using Tailwind](https://docs.astro.build/en/guides/styling/)
-- [Supporting multiple languages](https://docs.astro.build/en/guides/internationalization/)
+- Preserve the static Astro architecture.
+- Keep catalogue records in `src/data/`.
+- Keep schema and validation in `src/lib/`.
+- Keep source evidence separate from generated website output.
+- Run `npm test`, `npm run check`, and `npm run build` before finishing.
